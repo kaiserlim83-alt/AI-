@@ -1,0 +1,6 @@
+{
+  "name": "AI 윤리 딜레마",
+  "description": "학생, 교사, 일반인을 위한 인터랙티브 AI 윤리 딜레마 탐구 및 선택 성향 분석 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
